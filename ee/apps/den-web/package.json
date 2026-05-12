@@ -15,7 +15,7 @@
     "@openwork/ui": "workspace:*",
     "@paper-design/shaders-react": "0.0.72",
     "lucide-react": "^0.577.0",
-    "next": "16.2.1",
+    "next": "16.2.6",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
